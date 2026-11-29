@@ -1,0 +1,4 @@
+done.txt
+__pycache__/
+*.pyc
+.secrets/
