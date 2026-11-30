@@ -13,7 +13,7 @@ _The cloth as it stands on-chain: a hearth fire, 199 stitches placed by 199 real
 - Stats: https://onyx.testnets.gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch:stats
 - Daily archive: https://onyx.testnets.gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch:archive
 - Realm path: `gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch`
-- Demo video: _coming with the BUIDL submission_
+- Demo video: [Hearthstitch demo on YouTube (49 s)](https://youtu.be/gsMG-N9PYpE)
 
 > **About the opening picture.** To give the cloth something to gather around, the author seeded the fire with ten testnet wallets of his own, one stitch per wallet per minute, obeying the same cooldown as everyone else. Those ten wallets are the first entries on the leaderboard. The seeding script is in [`tools/seed/`](tools/seed). Everything after that is yours: stitch over it.
 
