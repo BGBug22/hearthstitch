@@ -6,7 +6,7 @@ Hearthstitch is a realm for the Gnome Tavern Hackathon. Any wallet can colour on
 
 ![The live cloth on Onyx](docs/cloth-preview.png)
 
-_The cloth as it stands on-chain: a hearth fire, 199 stitches placed by 199 real `Place` transactions._
+_The cloth on-chain: a hearth fire. As of 7 Dec 2026 (15:39 UTC) the realm counts 237 stitches by 14 wallets and 4 daily snapshots; the live page always shows the current numbers._
 
 - **Live realm (Onyx testnet, `onyx-1`):** https://onyx.testnets.gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch
 - Leaderboard: https://onyx.testnets.gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch:board
@@ -16,6 +16,8 @@ _The cloth as it stands on-chain: a hearth fire, 199 stitches placed by 199 real
 - Demo video (narrated, 1:52): [Hearthstitch demo on YouTube](https://youtu.be/ueK6d_SlUGM)
 
 > **About the opening picture.** To give the cloth something to gather around, the author seeded the fire with ten testnet wallets of his own, one stitch per wallet per minute, obeying the same cooldown as everyone else. Those ten wallets are the first entries on the leaderboard. The seeding script is in [`tools/seed/`](tools/seed). Everything after that is yours: stitch over it.
+
+> **Who has stitched so far.** Ten of the 14 wallets belong to the author (the deployer plus nine seed wallets). On 7 Dec 2026 the first stitch from outside arrived: a friend of the author placed linen at (0, 16) in block 1687059. Another wallet the author does not know stitched honey at (21, 7) the same day. Most of the cloth is still the author's own seeding, and this README says so on purpose.
 
 ## What you can do
 
@@ -139,6 +141,17 @@ gno test -v .
 | `TestRenderHomeForm` | the stitch form and navigation links |
 | `TestStitcherPageAndSanitize` | contributor page, cooldown display, hostile paths cannot inject markdown or HTML |
 | `TestPackUnpack` | snapshot encoding round-trip, palette integrity |
+
+## For judges: where to look
+
+| Criterion | What to check | Where |
+|---|---|---|
+| Technical quality (40%) | Five small files, one dependency (`avl`), no admin, no coins held. The rules in this README are constants in the code, and the 12 tests listed above cover them. | `r/hearthstitch/`, section "Tests" |
+| User appeal (20%) | One free testnet transaction is enough to take part; the page outlines the latest stitch at once. | live realm home page |
+| Creativity (20%) | The realm draws its own SVG, charts and colour chips, and keeps a day-by-day archive of the cloth. | `:archive`, `:stats` |
+| Docs and demo (20%) | This README, the narrated 1:52 video, and the seeding script kept in the repo for transparency. | links at the top, `tools/seed/` |
+
+Known limits, stated plainly: the browser form needs a Gno wallet extension such as Adena; and the realm code cannot be upgraded in place.
 
 ## Why it is original
 
