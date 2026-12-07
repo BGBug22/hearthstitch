@@ -144,12 +144,10 @@ gno test -v .
 
 ## For judges: where to look
 
-| Criterion | What to check | Where |
-|---|---|---|
-| Technical quality (40%) | Five small files, one dependency (`avl`), no admin, no coins held. The rules in this README are constants in the code, and the 12 tests listed above cover them. | `r/hearthstitch/`, section "Tests" |
-| User appeal (20%) | One free testnet transaction is enough to take part; the page outlines the latest stitch at once. | live realm home page |
-| Creativity (20%) | The realm draws its own SVG, charts and colour chips, and keeps a day-by-day archive of the cloth. | `:archive`, `:stats` |
-| Docs and demo (20%) | This README, the narrated 1:52 video, and the seeding script kept in the repo for transparency. | links at the top, `tools/seed/` |
+- **Technical quality (40%).** Five small files, one dependency (`avl`), no admin, no coins held. The rules in this README are constants in the code, and the 12 tests listed above cover them. See `r/hearthstitch/` and the "Tests" section.
+- **User appeal (20%).** One free testnet transaction is enough to take part; the page outlines the latest stitch at once. See the live realm home page.
+- **Creativity (20%).** The realm draws its own SVG, charts and colour chips, and keeps a day-by-day archive of the cloth. See `:archive` and `:stats`.
+- **Docs and demo (20%).** This README, the narrated 1:52 video, and the seeding script kept in the repo for transparency. See the links at the top and `tools/seed/`.
 
 Known limits, stated plainly: the browser form needs a Gno wallet extension such as Adena; and the realm code cannot be upgraded in place.
 
