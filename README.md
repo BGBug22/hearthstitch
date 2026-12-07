@@ -127,20 +127,18 @@ gno test -v .
 
 12 tests, all passing on the toolchain the Onyx testnet runs (`v1.8.0-rc.1`):
 
-| Test | Covers |
-|---|---|
-| `TestPlaceStitch` | placing, corners, x/y orientation, counters, row width |
-| `TestOverwrite` | reworking a cell, refusing a same-colour stitch, erasing |
-| `TestCooldown` | refusal at 0 s and 55 s with the exact wait, acceptance at 60 s, wallets are independent |
-| `TestInvalidInput` | out-of-range coordinates and colours; nothing recorded, no cooldown started |
-| `TestLeaderboard` | ordering, ties, copy-safety, more wallets than seats |
-| `TestStats` | colour counters, most used colour, tie rule, live census, stats rows on the pages |
-| `TestDailySnapshots` | cut at the first stitch after midnight, `Checkpoint`, skipped days, immutability, streaks, archive and day pages |
-| `TestArchivePaging` | 13 days across 3 pages, newer/older links, out-of-range page |
-| `TestRenderSVG` | every image on every page is well-formed SVG, and the picture decodes back to exactly the on-chain cells (empty, busy, worst case, archived) |
-| `TestRenderHomeForm` | the stitch form and navigation links |
-| `TestStitcherPageAndSanitize` | contributor page, cooldown display, hostile paths cannot inject markdown or HTML |
-| `TestPackUnpack` | snapshot encoding round-trip, palette integrity |
+- `TestPlaceStitch`: placing, corners, x/y orientation, counters, row width
+- `TestOverwrite`: reworking a cell, refusing a same-colour stitch, erasing
+- `TestCooldown`: refusal at 0 s and 55 s with the exact wait, acceptance at 60 s, wallets are independent
+- `TestInvalidInput`: out-of-range coordinates and colours; nothing recorded, no cooldown started
+- `TestLeaderboard`: ordering, ties, copy-safety, more wallets than seats
+- `TestStats`: colour counters, most used colour, tie rule, live census, stats rows on the pages
+- `TestDailySnapshots`: cut at the first stitch after midnight, `Checkpoint`, skipped days, immutability, streaks, archive and day pages
+- `TestArchivePaging`: 13 days across 3 pages, newer/older links, out-of-range page
+- `TestRenderSVG`: every image on every page is well-formed SVG, and the picture decodes back to exactly the on-chain cells (empty, busy, worst case, archived)
+- `TestRenderHomeForm`: the stitch form and navigation links
+- `TestStitcherPageAndSanitize`: contributor page, cooldown display, hostile paths cannot inject markdown or HTML
+- `TestPackUnpack`: snapshot encoding round-trip, palette integrity
 
 ## For judges: where to look
 
