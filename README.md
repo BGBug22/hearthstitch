@@ -6,7 +6,7 @@ Hearthstitch is a realm for the Gnome Tavern Hackathon. Any wallet can colour on
 
 ![The live cloth on Onyx](docs/cloth-preview.png)
 
-_The cloth on-chain: a hearth fire. As of 7 Dec 2026 (15:39 UTC) the realm counts 237 stitches by 14 wallets and 4 daily snapshots; the live page always shows the current numbers._
+_The cloth on-chain: a hearth fire. As of 9 Dec 2026 (18:54 UTC) the realm counts 244 stitches by 20 wallets and 6 daily snapshots; the live page always shows the current numbers._
 
 - **Live realm (Onyx testnet, `onyx-1`):** https://onyx.testnets.gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch
 - Leaderboard: https://onyx.testnets.gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch:board
@@ -17,7 +17,7 @@ _The cloth on-chain: a hearth fire. As of 7 Dec 2026 (15:39 UTC) the realm count
 
 > **About the opening picture.** To give the cloth something to gather around, the author seeded the fire with ten testnet wallets of his own, one stitch per wallet per minute, obeying the same cooldown as everyone else. Those ten wallets are the first entries on the leaderboard. The seeding script is in [`tools/seed/`](tools/seed). Everything after that is yours: stitch over it.
 
-> **Who has stitched so far.** Ten of the 14 wallets belong to the author (the deployer plus nine seed wallets). On 7 Dec 2026 the first stitch from outside arrived: a friend of the author placed linen at (0, 16) in block 1687059. Another wallet the author does not know stitched honey at (21, 7) the same day. Most of the cloth is still the author's own seeding, and this README says so on purpose.
+> **Who has stitched so far.** Ten of the 20 wallets belong to the author (the deployer plus nine seed wallets). On 7 Dec 2026 the first stitch from outside arrived: a friend of the author placed linen at (0, 16) in block 1687059. Another wallet the author does not know stitched honey at (21, 7) the same day. Since then more wallets have joined; the four newest (8–9 Dec 2026) were not invited by the author and their owners are unknown to him. Most of the cloth is still the author's own seeding, and this README says so on purpose.
 
 ## What you can do
 
